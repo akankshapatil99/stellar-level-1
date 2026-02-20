@@ -1,11 +1,10 @@
+# Stellar Rise-in Portfolio
 
-  # Stellar Wallet Integration
+This repository contains multiple projects.
 
-  This is a code bundle for Stellar Wallet Integration.
+# Projects
 
-  ## Running the code
+# [Stellar Wallet Integration](./Stellar%20Wallet%20Integration)
+A modern web application for integrating Stellar wallets (Freighter) with safe transaction signing and real-time monitoring.
 
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+*Created as part of the Stellar Rise-in program.*
